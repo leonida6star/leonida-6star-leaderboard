@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="en" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GTA 6 — 6-Star Wanted Level Survival World Records | Top 1000 Leaderboard</title>
+  <meta name="description" content="The official community-verified GTA 6 (Grand Theft Auto VI) 6-Star Wanted Level Survival World Record Leaderboard. Watch verified YouTube runs across Leonida & Vice City and submit your GTA 6 survival time for Top 1000." />
+  <meta name="keywords" content="GTA 6, GTA VI, Grand Theft Auto 6, Grand Theft Auto VI, GTA 6 6 star, GTA 6 6 stars, GTA 6 wanted level, GTA 6 world record, GTA 6 survival leaderboard, Vice City, Leonida" />
+  <meta name="robots" content="index, follow" />
+
+  <!-- Open Graph / Social Media Preview (Discord, X, Reddit, WhatsApp) -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="GTA 6 — 6-Star Survival World Records (Top 1000)" />
+  <meta property="og:description" content="How long can you survive 6 stars in Grand Theft Auto VI? Watch YouTube-verified world records and claim your spot in the GTA 6 Top 1000." />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="GTA 6 — 6-Star Wanted Level Survival Leaderboard" />
+  <meta name="twitter:description" content="Verified YouTube runs for the longest 6-star police chases in GTA 6 (Leonida & Vice City)." />
+
+  <!-- Structured Data for Google Search (JSON-LD) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "name": "GTA 6 — 6-Star Survival World Records",
+    "alternateName": ["GTA VI 6 Star Leaderboard", "Grand Theft Auto 6 Wanted Level Records"],
+    "description": "Global Top 1000 ranking of the longest verified 6-star wanted level survival runs in Grand Theft Auto VI (GTA 6)."
+  }
+  </script>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700;800&family=Orbitron:wght@700;800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Orbitron', 'sans-serif'],
+            mono: ['JetBrains Mono', 'monospace'],
+          },
+          colors: {
+            vice: {
+              bg: '#09070f',
+              card: '#120e1d',
+              surface: '#1a1429',
+              pink: '#ff2a85',
+              cyan: '#00f0ff',
+              sunset: '#ff8a00',
+              gold: '#ffd700',
+            }
+          },
+          animation: {
+            'pulse-fast': 'pulse 1.2s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+            'siren': 'siren 1.4s infinite alternate',
+          },
+          keyframes: {
+            siren: {
+              '0%': { boxShadow: '0 0 18px rgba(255, 42, 133, 0.35)', borderColor: 'rgba(255, 42, 133, 0.7)' },
+              '100%': { boxShadow: '0 0 22px rgba(0, 240, 255, 0.35)', borderColor: 'rgba(0, 240, 255, 0.7)' },
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #09070f;
+      background-image:
+        radial-gradient(circle at 12% 0%, rgba(255, 42, 133, 0.16), transparent 36%),
+        radial-gradient(circle at 88% 8%, rgba(0, 240, 255, 0.14), transparent 36%),
+        radial-gradient(circle at 50% 95%, rgba(255, 138, 0, 0.08), transparent 40%);
+      color: #f8fafc;
+      min-height: 100vh;
+    }
+
+    .vice-gradient-text {
+      background: linear-gradient(90deg, #ff2a85 0%, #ff8a00 50%, #00f0ff 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .glass-panel {
+      background: rgba(18, 14, 29, 0.86);
+      backdrop-filter: blur(14px);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .star-glow {
+      filter: drop-shadow(0 0 6px rgba(255, 215, 0, 0.75));
+    }
+
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #09070f;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #2a2142;
+      border-radius: 4px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #ff2a85;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-vice-pink selection:text-white">
+
+  <!-- =====================================================================
+       SITE CONFIGURATION (EDIT YOUR PASSCODE, ADS & FIREBASE KEYS HERE)
+       ===================================================================== -->
+  <script>
+    const SITE_CONFIG = {
+      siteTitle: "GTA 6 — 6-STAR SURVIVAL",
+      moderatorPasscode: "LEONIDA6", // Change this to your secret admin password
+      enableAdSlots: true,           // Set false to hide ad placeholders until AdSense/Sponsors are ready
+      featuredSponsorDiscord: "https://discord.gg",
+      firebaseConfig: {
+        // Paste your Firebase config here later to sync global submissions across all visitors
+        apiKey: "",
+        authDomain: "",
+        projectId: "",
+        storageBucket: "",
+        messagingSenderId: "",
+        appId: ""
+      }
+    };
+  </script>
+
+  <!-- TOP WANTED LEVEL BAR -->
+  <header class="sticky top-0 z-40 glass-panel border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-3">
+      <!-- Brand / GTA 6 Identity -->
+      <div class="flex items-center gap-3">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-vice-pink via-vice-sunset to-vice-cyan p-[1.5px] animate-siren">
+          <div class="w-full h-full bg-vice-bg rounded-[10px] flex flex-col items-center justify-center leading-none">
+            <span class="font-display font-black text-[10px] tracking-wider text-white">GTA</span>
+            <span class="font-display font-black text-base text-vice-cyan">VI</span>
+          </div>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <span class="font-display font-black text-sm sm:text-lg tracking-wider text-white">
+              GTA 6 <span class="vice-gradient-text">6-STAR</span>
+            </span>
+            <span class="hidden sm:inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-vice-pink/20 text-vice-pink border border-vice-pink/40">
+              <span class="w-1.5 h-1.5 rounded-full bg-vice-pink animate-ping"></span>
+              Top 1000
+            </span>
+          </div>
+          <p class="text-[11px] text-slate-400 hidden sm:block">Grand Theft Auto VI • Leonida &amp; Vice City Wanted Level Records</p>
+        </div>
+      </div>
+
+      <!-- Right Controls -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <!-- Live 6-Star Indicator -->
+        <div class="hidden md:flex items-center gap-1 px-3 py-1.5 rounded-lg bg-black/50 border border-white/10" title="Maximum 6-Star Wanted Level">
+          <i data-lucide="star" class="w-3.5 h-3.5 text-vice-gold fill-vice-gold star-glow"></i>
+          <i data-lucide="star" class="w-3.5 h-3.5 text-vice-gold fill-vice-gold star-glow"></i>
+          <i data-lucide="star" class="w-3.5 h-3.5 text-vice-gold fill-vice-gold star-glow"></i>
+          <i data-lucide="star" class="w-3.5 h-3.5 text-vice-gold fill-vice-gold star-glow"></i>
+          <i data-lucide="star" class="w-3.5 h-3.5 text-vice-gold fill-vice-gold star-glow"></i>
+          <i data-lucide="star" class="w-3.5 h-3.5 text-vice-pink fill-vice-pink animate-pulse-fast"></i>
+        </div>
+
+        <!-- Submit Run Button -->
+        <button onclick="openSubmitModal()" class="inline-flex items-center gap-2 px-3.5 py-2 rounded-xl font-bold text-xs sm:text-sm bg-gradient-to-r from-vice-pink to-vice-sunset text-white shadow-lg shadow-vice-pink/25 hover:opacity-95 active:scale-95 transition cursor-pointer">
+          <i data-lucide="plus-circle" class="w-4 h-4"></i>
+          <span>Submit GTA 6 Run</span>
+        </button>
+
+        <!-- Moderator Toggle -->
+        <button id="modToggleBtn" onclick="handleModToggle()" class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold bg-white/5 hover:bg-white/10 text-slate-300 border border-white/10 transition cursor-pointer" title="Moderator Verification Queue">
+          <i data-lucide="shield" class="w-4 h-4 text-vice-cyan"></i>
+          <span class="hidden sm:inline" id="modStatusLabel">Mod: OFF</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 sm:py-8 space-y-6">
+
+    <!-- HERO SECTION: GTA 6 IDENTITY + WORLD RECORD SPOTLIGHT -->
+    <section class="relative overflow-hidden rounded-2xl glass-panel p-6 sm:p-8 border border-white/10">
+      <div class="absolute -right-12 -top-12 w-64 h-64 bg-vice-pink/15 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -left-12 -bottom-12 w-64 h-64 bg-vice-cyan/15 rounded-full blur-3xl pointer-events-none"></div>
+
+      <div class="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-6 items-center">
+        <!-- Left Copy -->
+        <div class="lg:col-span-7 space-y-4">
+          <div class="inline-flex flex-wrap items-center gap-2 px-3 py-1 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-vice-cyan">
+            <i data-lucide="flame" class="w-3.5 h-3.5 text-vice-sunset"></i>
+            <span>GRAND THEFT AUTO VI • GLOBAL WANTED CHALLENGE</span>
+          </div>
+
+          <h1 class="font-display font-black text-2xl sm:text-4xl lg:text-5xl tracking-tight leading-tight text-white">
+            GTA 6 <span class="vice-gradient-text">6-STAR SURVIVAL</span> WORLD RECORDS
+          </h1>
+
+          <p class="text-slate-300 text-sm sm:text-base max-w-2xl leading-relaxed">
+            How long can you survive a full <strong class="text-white">6-star wanted level in GTA 6</strong> against Leonida State Tactical Units, NOOSE choppers, and armored blockade squads? Every single entry in our <strong class="text-vice-cyan">Top 1000 Leaderboard</strong> is manually verified via unedited <strong class="text-white">YouTube video proof</strong>.
+          </p>
+
+          <div class="flex flex-wrap items-center gap-3 pt-1">
+            <button onclick="openSubmitModal()" class="inline-flex items-center gap-2 px-5 py-3 rounded-xl font-extrabold text-sm bg-white text-vice-bg hover:bg-vice-cyan hover:text-vice-bg transition shadow-xl cursor-pointer">
+              <i data-lucide="youtube" class="w-4 h-4 text-red-600"></i>
+              <span>Submit YouTube Proof</span>
+            </button>
+            <button onclick="shareChallenge()" class="inline-flex items-center gap-2 px-4 py-3 rounded-xl font-bold text-sm bg-white/5 hover:bg-white/10 text-white border border-white/15 transition cursor-pointer">
+              <i data-lucide="share-2" class="w-4 h-4 text-vice-pink"></i>
+              <span>Challenge a Friend / Streamer</span>
+            </button>
+          </div>
+        </div>
+
+        <!-- Right World Record Card (#1 Spotlight) -->
+        <div class="lg:col-span-5">
+          <div id="worldRecordCard" class="rounded-2xl bg-gradient-to-br from-vice-surface to-black/90 border border-vice-gold/40 p-5 shadow-2xl relative overflow-hidden">
+            <div class="flex items-center justify-between mb-3">
+              <span class="inline-flex items-center gap-1.5 text-xs font-black uppercase tracking-wider text-vice-gold">
+                <i data-lucide="crown" class="w-4 h-4 fill-vice-gold"></i>
+                Current GTA 6 #1 World Record
+              </span>
+              <span class="px-2 py-0.5 rounded bg-emerald-500/15 text-emerald-400 border border-emerald-500/30 text-[11px] font-mono font-bold">
+                YT VERIFIED
+              </span>
+            </div>
+
+            <div id="wrContent" class="space-y-3">
+              <!-- Populated dynamically -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AD / SPONSORSHIP BANNER SLOT (MONETIZATION READY) -->
+    <div id="topAdSlot" class="rounded-xl border border-dashed border-white/15 bg-white/[0.02] px-4 py-3 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-slate-400">
+      <div class="flex items-center gap-2.5">
+        <span class="px-2 py-0.5 rounded bg-vice-gold/15 text-vice-gold font-mono font-bold text-[10px]">SPONSORED / AD SLOT</span>
+        <span>Want your <strong class="text-white">GTA 6 YouTube Channel</strong> or <strong class="text-white">Highlight Run</strong> pinned at the top of the leaderboard?</span>
+      </div>
+      <button onclick="openSponsorInfo()" class="px-3 py-1.5 rounded-lg bg-white/10 hover:bg-vice-pink hover:text-white text-white font-semibold transition shrink-0 cursor-pointer">
+        Feature Your Run
+      </button>
+    </div>
+
+    <!-- STATS & SEARCH / FILTER BAR -->
+    <section class="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
+      <div class="glass-panel rounded-xl p-4">
+        <div class="text-xs text-slate-400 font-medium">Verified GTA 6 Runs</div>
+        <div id="statTotalVerified" class="font-display font-black text-xl sm:text-2xl text-white mt-1">0</div>
+        <div class="text-[11px] text-emerald-400 mt-0.5">Top 1000 Eligible</div>
+      </div>
+      <div class="glass-panel rounded-xl p-4">
+        <div class="text-xs text-slate-400 font-medium">Target to Beat #1</div>
+        <div id="statTimeToBeat" class="font-mono font-extrabold text-xl sm:text-2xl text-vice-cyan mt-1">00:00:00</div>
+        <div class="text-[11px] text-slate-400 mt-0.5">Minimum for World Record</div>
+      </div>
+      <div class="glass-panel rounded-xl p-4">
+        <div class="text-xs text-slate-400 font-medium">Deadliest Zone</div>
+        <div id="statTopDistrict" class="font-bold text-lg sm:text-xl text-vice-pink mt-1 truncate">Vice Beach</div>
+        <div class="text-[11px] text-slate-400 mt-0.5">Most Top 100 Finishes</div>
+      </div>
+      <div class="glass-panel rounded-xl p-4">
+        <div class="text-xs text-slate-400 font-medium">Pending YouTube Review</div>
+        <div id="statPendingCount" class="font-display font-black text-xl sm:text-2xl text-vice-sunset mt-1">0</div>
+        <div class="text-[11px] text-slate-400 mt-0.5">Awaiting Mod Verification</div>
+      </div>
+    </section>
+
+    <!-- TABS & FILTER CONTROLS -->
+    <section class="glass-panel rounded-2xl p-4 sm:p-5 space-y-4">
+      <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
+        <!-- Tabs -->
+        <div class="flex flex-wrap items-center gap-2">
+          <button id="tabVerified" onclick="switchTab('verified')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-vice-pink text-white shadow-md shadow-vice-pink/25 transition cursor-pointer">
+            Top 1000 Verified
+          </button>
+          <button id="tabPending" onclick="switchTab('pending')" class="px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/5 text-slate-300 hover:bg-white/10 transition cursor-pointer flex items-center gap-1.5">
+            <span>Verification Queue</span>
+            <span id="pendingBadge" class="px-1.5 py-0.5 rounded-full text-[10px] bg-vice-sunset/20 text-vice-sunset">0</span>
+          </button>
+          <button onclick="openRulesModal()" class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-semibold bg-white/5 text-slate-300 hover:bg-white/10 transition cursor-pointer flex items-center gap-1.5">
+            <i data-lucide="file-check-2" class="w-4 h-4 text-vice-cyan"></i>
+            <span>GTA 6 Proof Rules</span>
+          </button>
+        </div>
+
+        <!-- Search & District Filter -->
+        <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-2.5">
+          <div class="relative">
+            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3 top-1/2 -translate-y-1/2"></i>
+            <input id="searchInput" type="text" oninput="renderLeaderboard()" placeholder="Search player, YouTube, district..." class="w-full sm:w-60 pl-9 pr-3 py-2 rounded-xl bg-black/50 border border-white/10 text-xs sm:text-sm text-white placeholder-slate-500 focus:outline-none focus:border-vice-cyan" />
+          </div>
+
+          <select id="districtFilter" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl bg-black/50 border border-white/10 text-xs sm:text-sm text-white focus:outline-none focus:border-vice-cyan">
+            <option value="ALL">All Leonida Zones</option>
+            <option value="Vice Beach">Vice Beach (Vice City)</option>
+            <option value="Downtown Vice">Downtown Vice City</option>
+            <option value="Port Gellhorn">Port Gellhorn</option>
+            <option value="Grassrivers">Grassrivers</option>
+            <option value="Ambrosia">Ambrosia</option>
+            <option value="Leonida Keys">Leonida Keys</option>
+          </select>
+
+          <select id="platformFilter" onchange="renderLeaderboard()" class="px-3 py-2 rounded-xl bg-black/50 border border-white/10 text-xs sm:text-sm text-white focus:outline-none focus:border-vice-cyan">
+            <option value="ALL">All Platforms</option>
+            <option value="PS5 / PS5 Pro">PS5 / PS5 Pro</option>
+            <option value="Xbox Series X|S">Xbox Series X|S</option>
+            <option value="PC">PC</option>
+          </select>
+        </div>
+      </div>
+
+      <!-- LEADERBOARD TABLE -->
+      <div class="overflow-x-auto rounded-xl border border-white/10">
+        <table class="w-full text-left border-collapse">
+          <thead>
+            <tr class="bg-white/[0.04] border-b border-white/10 text-[11px] uppercase tracking-wider text-slate-400 font-bold">
+              <th class="py-3.5 px-4 w-16">Rank</th>
+              <th class="py-3.5 px-4">Player / YouTube Channel</th>
+              <th class="py-3.5 px-4">6-Star Survival Time</th>
+              <th class="py-3.5 px-4 hidden md:table-cell">Leonida District</th>
+              <th class="py-3.5 px-4 hidden lg:table-cell">Platform</th>
+              <th class="py-3.5 px-4 text-right">Video Proof</th>
+            </tr>
+          </thead>
+          <tbody id="leaderboardBody" class="divide-y divide-white/5 text-sm">
+            <!-- Populated dynamically -->
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- FOOTER WITH GTA 6 DISCLAIMER & SEO CONTEXT -->
+    <footer class="glass-panel rounded-2xl p-5 text-xs text-slate-400 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+      <div class="space-y-1">
+        <p class="text-slate-300 font-semibold">GTA 6 — 6-Star Wanted Level Survival Leaderboard (Top 1000)</p>
+        <p>Independent fan-run community tracker for Grand Theft Auto VI (GTA 6). Not affiliated with Rockstar Games or Take-Two Interactive.</p>
+      </div>
+      <div class="flex flex-wrap items-center gap-3 shrink-0">
+        <button onclick="openRulesModal()" class="hover:text-vice-cyan transition cursor-pointer">Verification Rules</button>
+        <span>•</span>
+        <button onclick="openSponsorInfo()" class="hover:text-vice-pink transition cursor-pointer">Advertise / Feature Run</button>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- =====================================================================
+       MODAL 1: SUBMIT GTA 6 RUN
+       ===================================================================== -->
+  <div id="submitModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="glass-panel w-full max-w-lg rounded-2xl border border-white/15 p-6 space-y-5 relative max-h-[90vh] overflow-y-auto">
+      <div class="flex items-center justify-between">
+        <div>
+          <h2 class="font-display font-black text-lg text-white">SUBMIT GTA 6 6-STAR RUN</h2>
+          <p class="text-xs text-slate-400">Only unedited YouTube video links are accepted for Top 1000.</p>
+        </div>
+        <button onclick="closeModal('submitModal')" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <form id="submitForm" onsubmit="handleRunSubmit(event)" class="space-y-4">
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Player Gamertag / Handle *</label>
+            <input id="inpPlayer" required maxlength="28" placeholder="e.g. ViceKing_99" class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm text-white focus:outline-none focus:border-vice-cyan" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">YouTube Channel Name *</label>
+            <input id="inpChannel" required maxlength="36" placeholder="e.g. @ViceKingGaming" class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm text-white focus:outline-none focus:border-vice-cyan" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">YouTube Proof URL * (Full Video or Live VOD)</label>
+          <input id="inpYoutube" type="url" required placeholder="https://www.youtube.com/watch?v=..." class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm text-white focus:outline-none focus:border-vice-pink" />
+          <p class="text-[11px] text-slate-400 mt-1">Must show the 6th star appearing and continuous gameplay without cuts.</p>
+        </div>
+
+        <div class="grid grid-cols-3 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Hours *</label>
+            <input id="inpHours" type="number" min="0" max="99" value="0" required class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm font-mono text-white focus:outline-none focus:border-vice-cyan" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Minutes *</label>
+            <input id="inpMinutes" type="number" min="0" max="59" value="15" required class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm font-mono text-white focus:outline-none focus:border-vice-cyan" />
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Seconds *</label>
+            <input id="inpSeconds" type="number" min="0" max="59" value="0" required class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm font-mono text-white focus:outline-none focus:border-vice-cyan" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Starting Leonida Zone</label>
+            <select id="inpDistrict" class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm text-white focus:outline-none focus:border-vice-cyan">
+              <option value="Vice Beach">Vice Beach (Vice City)</option>
+              <option value="Downtown Vice">Downtown Vice City</option>
+              <option value="Port Gellhorn">Port Gellhorn</option>
+              <option value="Grassrivers">Grassrivers</option>
+              <option value="Ambrosia">Ambrosia</option>
+              <option value="Leonida Keys">Leonida Keys</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-xs font-bold text-slate-300 mb-1">Platform</label>
+            <select id="inpPlatform" class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm text-white focus:outline-none focus:border-vice-cyan">
+              <option value="PS5 / PS5 Pro">PS5 / PS5 Pro</option>
+              <option value="Xbox Series X|S">Xbox Series X|S</option>
+              <option value="PC">PC</option>
+            </select>
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-xs font-bold text-slate-300 mb-1">Strategy / Loadout Note (Optional)</label>
+          <input id="inpNote" maxlength="90" placeholder="e.g. No armor glitch, highway getaway + boat switch" class="w-full px-3 py-2.5 rounded-xl bg-black/60 border border-white/10 text-sm text-white focus:outline-none focus:border-vice-cyan" />
+        </div>
+
+        <div class="pt-2 flex items-center justify-end gap-2">
+          <button type="button" onclick="closeModal('submitModal')" class="px-4 py-2.5 rounded-xl text-xs font-bold bg-white/5 text-slate-300 hover:bg-white/10 cursor-pointer">Cancel</button>
+          <button type="submit" class="px-5 py-2.5 rounded-xl text-xs sm:text-sm font-extrabold bg-gradient-to-r from-vice-pink to-vice-sunset text-white shadow-lg cursor-pointer">
+            Send for YouTube Verification
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 2: WATCH YOUTUBE PROOF
+       ===================================================================== -->
+  <div id="videoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/85 backdrop-blur-sm p-4">
+    <div class="glass-panel w-full max-w-3xl rounded-2xl border border-white/15 p-5 space-y-4">
+      <div class="flex items-center justify-between gap-3">
+        <div>
+          <span class="text-[11px] font-mono uppercase text-vice-cyan font-bold">GTA 6 YouTube Proof Inspection</span>
+          <h3 id="vidModalTitle" class="font-bold text-base sm:text-lg text-white">Player Run</h3>
+        </div>
+        <button onclick="closeVideoModal()" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <div class="aspect-video w-full rounded-xl overflow-hidden bg-black border border-white/10">
+        <iframe id="vidIframe" class="w-full h-full" src="" title="GTA 6 YouTube Proof" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+
+      <div class="flex flex-wrap items-center justify-between gap-3 text-xs text-slate-300">
+        <div id="vidMeta" class="font-mono"></div>
+        <a id="vidExternalLink" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-red-600/20 text-red-400 border border-red-500/30 hover:bg-red-600/30 font-semibold">
+          <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+          <span>Open on YouTube</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL 3: VERIFICATION RULES & SPONSOR INFO
+       ===================================================================== -->
+  <div id="infoModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-black/80 backdrop-blur-sm p-4">
+    <div class="glass-panel w-full max-w-lg rounded-2xl border border-white/15 p-6 space-y-4">
+      <div class="flex items-center justify-between">
+        <h3 id="infoModalTitle" class="font-display font-black text-lg text-white">Rules</h3>
+        <button onclick="closeModal('infoModal')" class="p-2 rounded-lg bg-white/5 hover:bg-white/10 text-slate-300 cursor-pointer">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="infoModalBody" class="text-sm text-slate-300 space-y-3 leading-relaxed"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl glass-panel border border-vice-cyan/40 text-xs sm:text-sm font-semibold text-white shadow-2xl">
+    <i data-lucide="check-circle-2" class="w-4 h-4 text-vice-cyan shrink-0"></i>
+    <span id="toastText">Action completed</span>
+  </div>
+
+  <script>
+    // =========================================================================
+    // INITIAL SEED DATA (REALISTIC GTA 6 SHOWCASE RUNS SO SITE LAUNCHES STRONG)
+    // =========================================================================
+    const DEFAULT_RUNS = [
+      {
+        id: "gta6-wr-001",
+        player: "LuciaV_Runner",
+        channel: "@LuciaVSpeedruns",
+        seconds: 5142, // 01:25:42
+        district: "Vice Beach",
+        platform: "PS5 / PS5 Pro",
+        youtubeUrl: "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+        note: "Full 6-star continuous run, zero interior safe-spot exploits",
+        status: "verified",
+        featured: true,
+        submittedAt: "2026-11-28"
+      },
+      {
+        id: "gta6-002",
+        player: "LeonidaOutlaw",
+        channel: "@LeonidaOutlawTV",
+        seconds: 4395, // 01:13:15
+        district: "Port Gellhorn",
+        platform: "PS5 / PS5 Pro",
+        youtubeUrl: "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+        note: "Off-road Swamp & Highway rotation, armor truck hijack",
+        status: "verified",
+        featured: false,
+        submittedAt: "2026-11-28"
+      },
+      {
+        id: "gta6-003",
+        player: "JasonD_Clutch",
+        channel: "@JasonDPlays",
+        seconds: 3710, // 01:01:50
+        district: "Downtown Vice",
+        platform: "Xbox Series X|S",
+        youtubeUrl: "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+        note: " Rooftop holdout + metro tunnel escape chain",
+        status: "verified",
+        featured: false,
+        submittedAt: "2026-11-27"
+      },
+      {
+        id: "gta6-004",
+        player: "ViceCityGhost",
+        channel: "@ViceCityGhost",
+        seconds: 2948, // 00:49:08
+        district: "Leonida Keys",
+        platform: "PS5 / PS5 Pro",
+        youtubeUrl: "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+        note: "Bridge blockade breaks + speedboat coastal evasion",
+        status: "verified",
+        featured: false,
+        submittedAt: "2026-11-27"
+      },
+      {
+        id: "gta6-005",
+        player: "GatorSwampKing",
+        channel: "@SwampKingYT",
+        seconds: 2419, // 00:40:19
+        district: "Grassrivers",
+        platform: "Xbox Series X|S",
+        youtubeUrl: "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+        note: "Airboat + dense marsh cover vs NOOSE choppers",
+        status: "verified",
+        featured: false,
+        submittedAt: "2026-11-26"
+      },
+      {
+        id: "gta6-pending-01",
+        player: "NeonDrifter_6",
+        channel: "@NeonDrifterGTA",
+        seconds: 3120, // 00:52:00
+        district: "Ambrosia",
+        platform: "PS5 / PS5 Pro",
+        youtubeUrl: "https://www.youtube.com/watch?v=QdBZY2fkU-0",
+        note: "Awaiting moderator timestamp check from 02:14 to 54:14",
+        status: "pending",
+        featured: false,
+        submittedAt: "2026-11-29"
+      }
+    ];
+
+    const STORAGE_KEY = "gta6_6star_runs_v1";
+    let runs = [];
+    let currentTab = "verified";
+    let isModerator = false;
+
+    // =========================================================================
+    // HELPERS: TIME & YOUTUBE PARSING
+    // =========================================================================
+    function formatDuration(totalSeconds) {
+      const hrs = Math.floor(totalSeconds / 3600);
+      const mins = Math.floor((totalSeconds % 3600) / 60);
+      const secs = totalSeconds % 60;
+      return [hrs, mins, secs].map(v => String(v).padStart(2, "0")).join(":");
+    }
+
+    function extractYouTubeId(url) {
+      try {
+        const parsed = new URL(url);
+        if (parsed.hostname.includes("youtu.be")) {
+          return parsed.pathname.replace("/", "").split("?")[0];
+        }
+        if (parsed.searchParams.get("v")) {
+          return parsed.searchParams.get("v");
+        }
+        if (parsed.pathname.includes("/shorts/")) {
+          return parsed.pathname.split("/shorts/")[1].split("?")[0];
+        }
+        if (parsed.pathname.includes("/live/")) {
+          return parsed.pathname.split("/live/")[1].split("?")[0];
+        }
+      } catch (e) {
+        return null;
+      }
+      return null;
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById("toast");
+      document.getElementById("toastText").textContent = msg;
+      toast.classList.remove("hidden");
+      toast.classList.add("flex");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+        toast.classList.remove("flex");
+      }, 3200);
+    }
+
+    // =========================================================================
+    // DATA PERSISTENCE
+    // =========================================================================
+    function loadRuns() {
+      const saved = localStorage.getItem(STORAGE_KEY);
+      if (saved) {
+        try {
+          runs = JSON.parse(saved);
+        } catch {
+          runs = [...DEFAULT_RUNS];
+        }
+      } else {
+        runs = [...DEFAULT_RUNS];
+        saveRuns();
+      }
+    }
+
+    function saveRuns() {
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(runs));
+    }
+
+    // =========================================================================
+    // RENDERING
+    // =========================================================================
+    function renderLeaderboard() {
+      const search = document.getElementById("searchInput").value.trim().toLowerCase();
+      const district = document.getElementById("districtFilter").value;
+      const platform = document.getElementById("platformFilter").value;
+
+      const verifiedAll = runs
+        .filter(r => r.status === "verified")
+        .sort((a, b) => b.seconds - a.seconds)
+        .slice(0, 1000);
+
+      const pendingAll = runs
+        .filter(r => r.status === "pending")
+        .sort((a, b) => b.seconds - a.seconds);
+
+      // Update Top Stats
+      document.getElementById("statTotalVerified").textContent = verifiedAll.length;
+      document.getElementById("statPendingCount").textContent = pendingAll.length;
+      document.getElementById("pendingBadge").textContent = pendingAll.length;
+
+      if (verifiedAll.length > 0) {
+        const wr = verifiedAll[0];
+        document.getElementById("statTimeToBeat").textContent = formatDuration(wr.seconds + 1);
+
+        // Most common district
+        const counts = {};
+        verifiedAll.forEach(r => { counts[r.district] = (counts[r.district] || 0) + 1; });
+        const topDist = Object.entries(counts).sort((a, b) => b[1] - a[1])[0][0];
+        document.getElementById("statTopDistrict").textContent = topDist;
+
+        // Render WR Spotlight Card
+        document.getElementById("wrContent").innerHTML = `
+          <div class="flex items-baseline justify-between gap-2">
+            <div class="font-mono font-black text-3xl sm:text-4xl text-white tracking-tight">${formatDuration(wr.seconds)}</div>
+            <span class="text-xs text-slate-400 font-medium">${wr.district}</span>
+          </div>
+          <div class="flex items-center justify-between text-xs pt-1 border-t border-white/10">
+            <div>
+              <span class="text-slate-400">Holder:</span>
+              <strong class="text-white ml-1">${escapeHtml(wr.player)}</strong>
+              <span class="text-vice-cyan ml-1">(${escapeHtml(wr.channel)})</span>
+            </div>
+            <button onclick="openVideoModal('${wr.id}')" class="inline-flex items-center gap-1 px-2.5 py-1 rounded-lg bg-vice-pink text-white font-bold hover:opacity-90 cursor-pointer">
+              <i data-lucide="play" class="w-3 h-3 fill-white"></i>
+              <span>Watch</span>
+            </button>
+          </div>
+        `;
+      } else {
+        document.getElementById("statTimeToBeat").textContent = "00:00:01";
+        document.getElementById("wrContent").innerHTML = `<p class="text-xs text-slate-400">No verified runs yet. Be the first GTA 6 #1 World Record holder!</p>`;
+      }
+
+      // Filter active list
+      const sourceList = currentTab === "verified" ? verifiedAll : pendingAll;
+      const filtered = sourceList.filter(r => {
+        const matchSearch =
+          !search ||
+          r.player.toLowerCase().includes(search) ||
+          r.channel.toLowerCase().includes(search) ||
+          r.district.toLowerCase().includes(search) ||
+          (r.note && r.note.toLowerCase().includes(search));
+        const matchDistrict = district === "ALL" || r.district === district;
+        const matchPlatform = platform === "ALL" || r.platform === platform;
+        return matchSearch && matchDistrict && matchPlatform;
+      });
+
+      const tbody = document.getElementById("leaderboardBody");
+      if (filtered.length === 0) {
+        tbody.innerHTML = `
+          <tr>
+            <td colspan="6" class="py-10 px-4 text-center text-slate-400 text-sm">
+              No GTA 6 runs match your current filter.
+            </td>
+          </tr>
+        `;
+        lucide.createIcons();
+        return;
+      }
+
+      tbody.innerHTML = filtered.map((run) => {
+        const globalRank = currentTab === "verified"
+          ? verifiedAll.findIndex(item => item.id === run.id) + 1
+          : null;
+
+        let rankBadge = `<span class="font-mono font-bold text-slate-400">#${globalRank}</span>`;
+        if (globalRank === 1) {
+          rankBadge = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-vice-gold/20 text-vice-gold border border-vice-gold/40 font-mono font-black text-xs">#1</span>`;
+        } else if (globalRank === 2) {
+          rankBadge = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-slate-300/20 text-slate-200 border border-slate-300/40 font-mono font-black text-xs">#2</span>`;
+        } else if (globalRank === 3) {
+          rankBadge = `<span class="inline-flex items-center gap-1 px-2 py-0.5 rounded-md bg-amber-600/20 text-amber-400 border border-amber-500/40 font-mono font-black text-xs">#3</span>`;
+        } else if (!globalRank) {
+          rankBadge = `<span class="px-2 py-0.5 rounded bg-vice-sunset/15 text-vice-sunset font-mono text-[11px] font-bold">QUEUE</span>`;
+        }
+
+        const modControls = isModerator ? `
+          <div class="inline-flex items-center gap-1.5 ml-2">
+            ${run.status === "pending" ? `
+              <button onclick="approveRun('${run.id}')" class="px-2 py-1 rounded bg-emerald-500/20 hover:bg-emerald-500 text-emerald-300 hover:text-white text-[11px] font-bold transition cursor-pointer" title="Approve to Top 1000">
+                Approve
+              </button>
+            ` : ""}
+            <button onclick="deleteRun('${run.id}')" class="px-2 py-1 rounded bg-red-500/20 hover:bg-red-500 text-red-300 hover:text-white text-[11px] font-bold transition cursor-pointer" title="Remove Entry">
+              Delete
+            </button>
+          </div>
+        ` : "";
+
+        return `
+          <tr class="hover:bg-white/[0.03] transition ${run.featured ? 'bg-vice-gold/[0.04]' : ''}">
+            <td class="py-3.5 px-4 whitespace-nowrap">${rankBadge}</td>
+            <td class="py-3.5 px-4">
+              <div class="flex items-center gap-2 flex-wrap">
+                <span class="font-bold text-white">${escapeHtml(run.player)}</span>
+                ${run.featured ? `<span class="px-1.5 py-0.5 rounded text-[10px] font-bold bg-vice-gold/20 text-vice-gold border border-vice-gold/30">FEATURED</span>` : ""}
+              </div>
+              <div class="text-xs text-vice-cyan font-medium">${escapeHtml(run.channel)}</div>
+              ${run.note ? `<div class="text-[11px] text-slate-400 mt-0.5 line-clamp-1">${escapeHtml(run.note)}</div>` : ""}
+            </td>
+            <td class="py-3.5 px-4 whitespace-nowrap">
+              <span class="font-mono font-extrabold text-base text-white">${formatDuration(run.seconds)}</span>
+            </td>
+            <td class="py-3.5 px-4 hidden md:table-cell whitespace-nowrap text-xs text-slate-300">${escapeHtml(run.district)}</td>
+            <td class="py-3.5 px-4 hidden lg:table-cell whitespace-nowrap text-xs text-slate-400">${escapeHtml(run.platform)}</td>
+            <td class="py-3.5 px-4 text-right whitespace-nowrap">
+              <button onclick="openVideoModal('${run.id}')" class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-red-600/20 hover:bg-red-600 text-red-300 hover:text-white border border-red-500/30 text-xs font-bold transition cursor-pointer">
+                <i data-lucide="youtube" class="w-3.5 h-3.5"></i>
+                <span>Watch Proof</span>
+              </button>
+              ${modControls}
+            </td>
+          </tr>
+        `;
+      }).join("");
+
+      lucide.createIcons();
+    }
+
+    function escapeHtml(str) {
+      return String(str || "")
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    // =========================================================================
+    // INTERACTIONS & MODERATION
+    // =========================================================================
+    function switchTab(tab) {
+      currentTab = tab;
+      const tabV = document.getElementById("tabVerified");
+      const tabP = document.getElementById("tabPending");
+      if (tab === "verified") {
+        tabV.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-vice-pink text-white shadow-md shadow-vice-pink/25 transition cursor-pointer";
+        tabP.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/5 text-slate-300 hover:bg-white/10 transition cursor-pointer flex items-center gap-1.5";
+      } else {
+        tabP.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-vice-sunset text-white shadow-md shadow-vice-sunset/25 transition cursor-pointer flex items-center gap-1.5";
+        tabV.className = "px-4 py-2 rounded-xl text-xs sm:text-sm font-bold bg-white/5 text-slate-300 hover:bg-white/10 transition cursor-pointer";
+      }
+      renderLeaderboard();
+    }
+
+    function handleModToggle() {
+      if (isModerator) {
+        isModerator = false;
+        document.getElementById("modStatusLabel").textContent = "Mod: OFF";
+        document.getElementById("modToggleBtn").classList.remove("border-vice-cyan", "bg-vice-cyan/15");
+        showToast("Moderator mode disabled.");
+        renderLeaderboard();
+        return;
+      }
+
+      const pass = prompt("Enter Moderator Passcode:");
+      if (pass === SITE_CONFIG.moderatorPasscode) {
+        isModerator = true;
+        document.getElementById("modStatusLabel").textContent = "Mod: ON";
+        document.getElementById("modToggleBtn").classList.add("border-vice-cyan", "bg-vice-cyan/15");
+        showToast("Moderator mode unlocked!");
+        renderLeaderboard();
+      } else if (pass !== null) {
+        showToast("Invalid moderator passcode.");
+      }
+    }
+
+    function approveRun(id) {
+      const idx = runs.findIndex(r => r.id === id);
+      if (idx !== -1) {
+        runs[idx].status = "verified";
+        saveRuns();
+        renderLeaderboard();
+        showToast("Run verified and added to GTA 6 Top 1000!");
+      }
+    }
+
+    function deleteRun(id) {
+      if (!confirm("Remove this GTA 6 submission permanently?")) return;
+      runs = runs.filter(r => r.id !== id);
+      saveRuns();
+      renderLeaderboard();
+      showToast("Entry removed.");
+    }
+
+    function handleRunSubmit(e) {
+      e.preventDefault();
+      const player = document.getElementById("inpPlayer").value.trim();
+      const channel = document.getElementById("inpChannel").value.trim();
+      const youtubeUrl = document.getElementById("inpYoutube").value.trim();
+      const hrs = parseInt(document.getElementById("inpHours").value, 10) || 0;
+      const mins = parseInt(document.getElementById("inpMinutes").value, 10) || 0;
+      const secs = parseInt(document.getElementById("inpSeconds").value, 10) || 0;
+      const district = document.getElementById("inpDistrict").value;
+      const platform = document.getElementById("inpPlatform").value;
+      const note = document.getElementById("inpNote").value.trim();
+
+      const videoId = extractYouTubeId(youtubeUrl);
+      if (!videoId) {
+        alert("Please enter a valid YouTube video URL (youtube.com or youtu.be).");
+        return;
+      }
+
+      const totalSeconds = hrs * 3600 + mins * 60 + secs;
+      if (totalSeconds < 60) {
+        alert("Minimum GTA 6 6-star survival submission is 00:01:00.");
+        return;
+      }
+
+      const newRun = {
+        id: "gta6-" + Date.now(),
+        player,
+        channel: channel.startsWith("@") ? channel : "@" + channel,
+        seconds: totalSeconds,
+        district,
+        platform,
+        youtubeUrl,
+        note,
+        status: "pending",
+        featured: false,
+        submittedAt: new Date().toISOString().slice(0, 10)
+      };
+
+      runs.push(newRun);
+      saveRuns();
+      document.getElementById("submitForm").reset();
+      closeModal("submitModal");
+      switchTab("pending");
+      showToast("Submitted! Your YouTube video is now in the verification queue.");
+    }
+
+    // =========================================================================
+    // MODALS & SHARING
+    // =========================================================================
+    function openSubmitModal() {
+      const m = document.getElementById("submitModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function closeModal(id) {
+      const m = document.getElementById(id);
+      m.classList.add("hidden");
+      m.classList.remove("flex");
+    }
+
+    function openVideoModal(id) {
+      const run = runs.find(r => r.id === id);
+      if (!run) return;
+      const vidId = extractYouTubeId(run.youtubeUrl);
+      document.getElementById("vidModalTitle").textContent = `${run.player} — ${formatDuration(run.seconds)} (GTA 6 6-Star)`;
+      document.getElementById("vidMeta").textContent = `${run.channel} • ${run.district} • ${run.platform}`;
+      document.getElementById("vidExternalLink").href = run.youtubeUrl;
+      document.getElementById("vidIframe").src = vidId ? `https://www.youtube.com/embed/${vidId}?autoplay=1` : "";
+      const m = document.getElementById("videoModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function closeVideoModal() {
+      document.getElementById("vidIframe").src = "";
+      closeModal("videoModal");
+    }
+
+    function openRulesModal() {
+      document.getElementById("infoModalTitle").textContent = "GTA 6 6-Star Verification Rules";
+      document.getElementById("infoModalBody").innerHTML = `
+        <ul class="list-disc pl-5 space-y-2">
+          <li><strong>Unedited YouTube Video Only:</strong> Full gameplay must be uploaded to YouTube (public or unlisted) showing the exact moment the 6th star triggers until character death or capture.</li>
+          <li><strong>No Mods / God-Mode / Wallbreaches:</strong> Standard retail GTA 6 gameplay only. Exploiting out-of-bounds map glitches results in instant disqualification.</li>
+          <li><strong>HUD Visible:</strong> Wanted level stars and mini-map must remain visible throughout the run.</li>
+          <li><strong>Top 1000 Cutoff:</strong> Only the longest 1,000 verified runs remain active on the main global leaderboard.</li>
+        </ul>
+      `;
+      const m = document.getElementById("infoModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function openSponsorInfo() {
+      document.getElementById("infoModalTitle").textContent = "Feature Your GTA 6 Channel / Run";
+      document.getElementById("infoModalBody").innerHTML = `
+        <p>Grow your YouTube or Twitch channel by pinning your verified <strong>GTA 6 6-Star Run</strong> with a gold <strong>FEATURED</strong> badge or placing a banner slot above the Top 1000 table.</p>
+        <p class="text-xs text-slate-400">Once connected to your contact email or Stripe/Ko-fi link, creators can sponsor top placement directly here.</p>
+      `;
+      const m = document.getElementById("infoModal");
+      m.classList.remove("hidden");
+      m.classList.add("flex");
+    }
+
+    function shareChallenge() {
+      const wr = runs.filter(r => r.status === "verified").sort((a, b) => b.seconds - a.seconds)[0];
+      const wrText = wr ? formatDuration(wr.seconds) : "01:25:42";
+      const shareMsg = `The current GTA 6 6-Star Wanted Level World Record is ${wrText}. Can you survive longer and make the Top 1000? ${window.location.href}`;
+      if (navigator.share) {
+        navigator.share({ title: "GTA 6 — 6-Star Survival World Records", text: shareMsg, url: window.location.href }).catch(() => {});
+      } else if (navigator.clipboard) {
+        navigator.clipboard.writeText(shareMsg);
+        showToast("GTA 6 challenge link copied to clipboard!");
+      }
+    }
+
+    // =========================================================================
+    // INIT
+    // =========================================================================
+    loadRuns();
+    if (!SITE_CONFIG.enableAdSlots) {
+      document.getElementById("topAdSlot").classList.add("hidden");
+    }
+    renderLeaderboard();
+    lucide.createIcons();
+  </script>
+</body>
+</html>
